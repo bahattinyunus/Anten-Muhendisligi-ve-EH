@@ -172,3 +172,7 @@ Bu proje **MIT Lisansı** ile korunmaktadır. Akademik veya profesyonel katkı s
 **Yazar:** [Bahattin Yunus Çetin](https://github.com/arch-yunus)  
 *IT Architect & RF Systems Researcher*  
 📡 *Post-AI Anten Mühendisliği Külliyatı - v2.0 Sovereign Edition*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
